@@ -280,8 +280,8 @@
     <h1 class="title">نبض كلاود واتساب</h1>
     <p class="subtitle">أهم أخبار وتحديثات WhatsApp Cloud API مُجمَّعة ومُلخَّصة بالعربي، جاهزة تقرأها في أي وقت أو تنسخ منها وتشاركها على لينكيدإن أو قبيلة.</p>
     <div class="meta-row">
-      <span>آخر تحديث: <b data-role="last-updated">9 ديسمبر 2026</b></span>
-      <span>عدد الأخبار المرصودة: <b data-role="entry-count">15</b></span>
+      <span>آخر تحديث: <b data-role="last-updated">11 ديسمبر 2026</b></span>
+      <span>عدد الأخبار المرصودة: <b data-role="entry-count">17</b></span>
       <span>المصادر: <b>Meta for Developers · TechCrunch · 360dialog · Invent · Reddit ‎r/WhatsappBusinessAPI</b></span>
     </div>
   </header>
@@ -298,6 +298,34 @@
   </section>
 
   <main id="entries">
+    <article class="entry" data-date="2026-12-08">
+      <span class="entry-date">25 نوفمبر – 8 ديسمبر 2026 — تحديثات استهلاكية</span>
+      <h2 class="entry-title">واتساب يطلق "تنبيه الاحتيال" ويوسّع الرسائل المجدولة — وتأثير محتمل على محادثات التواصل الأول مع العملاء</h2>
+      <p class="entry-body">من 8 ديسمبر، واتساب بدأ طرح ميزة اختيارية اسمها "Scam Alert": لما حد مش محفوظ عندك يبعتلك رسالة، التطبيق بيوقف المحادثة مؤقتًا ويعرضلك سياق زي بلد إرسال الرسالة والجروبات المشتركة بينكم، قبل ما تقرر ترد أو تحظر وتبلّغ. الميزة بتشتغل بالكامل على الجهاز والتشفير من طرف لطرف فاضل زي ما هو، وبتبدأ في الدول اللي الإنجليزي منتشر فيها الأول. المهم للمطورين: لو شركتك بتبدأ محادثات مع عملاء جداد مش حافظين رقمك (زي حملات Click-to-WhatsApp أو رسائل أول تواصل)، رسائلك ممكن تتصنّف "مرسل غير معروف" من ناحية المستخدم، وممكن يحتاج يتخطى تنبيه قبل ما يقرا ردك — يستاهل تاخد بالك من ده في قياس معدلات الرد على أول رسالة.</p>
+      <p class="entry-body">وبالتوازي، من 25 نوفمبر بدأ طرح "الرسائل المجدولة" للمستخدمين: تقدر تكتب رسالة نص أو صورة أو فيديو وتحددلها وقت إرسال من 10 دقايق لحد 14 يوم قدام، في الشات الفردي والجروب، وبتتسلّم حتى لو الموبايل مقفول. الرسالة بتوصل في توقيت الإرسال المحدد مش وقت الكتابة، فلو بتحلل أوقات رد العملاء أو بتبني أي منطق على توقيت الرسايل الواردة من العميل، خد بالك إن التوقيت اللي هيوصلك على الـ webhook هو وقت الإرسال الفعلي بس المحتوى ممكن يكون اتكتب قبله بأيام.</p>
+      <div class="entry-footer">
+        <div class="entry-tags"><span class="tag">تحديث استهلاكي</span><span class="tag">تنبيه للمطورين</span></div>
+        <div class="entry-actions">
+          <a class="source-link" href="https://blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick" target="_blank" rel="noopener">WhatsApp Blog — Scam Alert</a>
+          <button class="copy-btn" type="button">نسخ الملخص</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="entry" data-date="2026-12-08">
+      <span class="entry-date">4 – 8 ديسمبر 2026 — تحديثات من مزودي الخدمة (BSP)</span>
+      <h2 class="entry-title">Direct Send بيدعم الوسائط دلوقتي، وPix وBoleto وروابط الدفع بتتوسع على واجهة WhatsApp Card</h2>
+      <p class="entry-body">تويليو أعلنت في 4 ديسمبر إن Utility Direct Send — ميزة ميتا اللي بتخليك تبعت رسائل تنبيه معاملات من غير ما تستنى اعتماد قالب — بقت بتدعم الوسائط: تقدر تبعت صور وملفات PDF وفيديوهات في رسائل الـ Direct Send مباشرة من غير قالب معتمد مسبقًا. ده توسيع لقدرة Direct Send اللي كانت لحد دلوقتي مقتصرة على رسائل نصية وأزرار تفاعلية بس (CTA وReply buttons ومصادقة)، فلو بتستخدم Direct Send لتنبيهات زي تأكيد الطلبات أو إيصالات الدفع، بقى تقدر ترفقلها الإيصال أو الصورة مباشرة.</p>
+      <p class="entry-body">وفي 8 ديسمبر، تويليو أضافت كمان دعم Boleto وPayment Links في Twilio Pay، بالإضافة لأزرار تفاعلية جديدة لـPix وPayment Link وBoleto في WhatsApp Card — وكلها طرق دفع موجودة أصلًا في منصة واتساب بيزنس للبرازيل (Pix، Boleto، روابط الدفع)، بس دلوقتي بقت متاحة بشكل أوسع عن طريق مزودي الخدمة زي تويليو، يعني تقدر تطلب دفعة أو تبعت لينك شراء ويكمّل العميل الدفع من جوه المحادثة نفسها من غير ما يخرج من واتساب.</p>
+      <div class="entry-footer">
+        <div class="entry-tags"><span class="tag">Direct Send</span><span class="tag">مدفوعات</span><span class="tag">BSP</span></div>
+        <div class="entry-actions">
+          <a class="source-link" href="https://www.twilio.com/en-us/changelog/whatsapp-direct-send-media" target="_blank" rel="noopener">Twilio Changelog — WhatsApp Direct Send Media</a>
+          <button class="copy-btn" type="button">نسخ الملخص</button>
+        </div>
+      </div>
+    </article>
+
     <article class="entry" data-date="2026-12-01">
       <span class="entry-date">1 ديسمبر 2026 — الموعد النهائي: 31 ديسمبر 2026</span>
       <h2 class="entry-title">مهلة نقل حسابات الهند لفاتورة بالروبية قبل 31 ديسمبر، وخريطة تعديلات تسعير عالمية من 1 يناير 2027</h2>
@@ -486,7 +514,7 @@
 
   <footer class="page-footer">
     <span>الصفحة دي بتتحدث تلقائيًا كل يومين — الساعة 9 بالليل بتوقيت القاهرة.</span>
-    <span>آخر إعداد: 9 ديسمبر 2026</span>
+    <span>آخر إعداد: 11 ديسمبر 2026</span>
   </footer>
 </div>
 
