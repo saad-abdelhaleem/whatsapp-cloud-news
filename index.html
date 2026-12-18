@@ -280,8 +280,8 @@
     <h1 class="title">نبض كلاود واتساب</h1>
     <p class="subtitle">أهم أخبار وتحديثات WhatsApp Cloud API مُجمَّعة ومُلخَّصة بالعربي، جاهزة تقرأها في أي وقت أو تنسخ منها وتشاركها على لينكيدإن أو قبيلة.</p>
     <div class="meta-row">
-      <span>آخر تحديث: <b data-role="last-updated">17 ديسمبر 2026</b></span>
-      <span>عدد الأخبار المرصودة: <b data-role="entry-count">20</b></span>
+      <span>آخر تحديث: <b data-role="last-updated">18 ديسمبر 2026</b></span>
+      <span>عدد الأخبار المرصودة: <b data-role="entry-count">21</b></span>
       <span>المصادر: <b>Meta for Developers · TechCrunch · 360dialog · Invent · Reddit ‎r/WhatsappBusinessAPI</b></span>
     </div>
   </header>
@@ -298,6 +298,20 @@
   </section>
 
   <main id="entries">
+    <article class="entry" data-date="2026-12-17">
+      <span class="entry-date">17 ديسمبر 2026 — تطور فني في نموذج الحساب</span>
+      <h2 class="entry-title">ميتا تفصل هوية حساب واتساب عن حساب الفوترة: تعرف على WAAC وmessaging_account_id قبل مهلة 31 ديسمبر</h2>
+      <p class="entry-body">مع اقتراب مهلة 31 ديسمبر 2026 (نفس موعد نقل حسابات الهند لفاتورة الروبية)، ميتا بتفصل نموذج حساب واتساب بيزنس لقسمين منفصلين: حساب واتساب (WhatsApp Account أو WAAC) اللي بيمثّل هوية البيزنس زي ما بيشوفها المستخدم (رقم الهاتف، البروفايل، الكتالوج)، و"حساب المراسلة" (Messaging Account) اللي بيتولى القوالب والفوترة والاشتراك في الـ webhooks. معرّف WABA اللي إنت متعود عليه بقى هو نفسه معرّف حساب المراسلة الجديد، ولو بتشتغل مع أكتر من شريك (partner) على نفس الرقم، كل شريك بياخد حساب مراسلة منفصل بفوترة وقوالب ومقاييس معزولة عن التاني — ده بيحل مشكلة ظهور نفس البيزنس كأكتر من "جهة اتصال" في شات العميل بسبب إن كل شريك كان محتاج رقم هاتف منفصل في النظام القديم.</p>
+      <p class="entry-body">الجزء اللي محتاج تتحرك فيه دلوقتي: حقل paid_messaging_account_id القديم بقى اسم بديل (alias) مهجور، وميتا طلبت الترحيل لاسمه الجديد messaging_account_id قبل 31 ديسمبر 2026. الحقل ده لازم تبعته في طلبات الإرسال لو التوكن بتاعك عنده صلاحية وصول لأكتر من حساب مراسلة على نفس الرقم — وإلا ميتا ممكن تحاسب الرسالة أو تنسبها لحساب مراسلة إنت مش قاصده، أو ترفض الطلب خالص. الحقل دلوقتي اختياري (بعد اكتمال المرحلة الأولى في أكتوبر 2026)، وهيبقى إلزامي في أحدث إصدار Graph API بداية من النص الأول من 2027 لحالات الحسابات المتعددة، وإلزامي تمامًا بحلول النص الأول من 2028 — وقتها أي API بتحدد رقم الهاتف في مسار الرابط (path) لازم تستخدم معرّف WAAC بدل كده. لو بتدير تكاملات معقدة أو عندك أكتر من شريك على نفس الرقم، يستاهل تراجع الكود بتاعك دلوقتي قبل ما الحقل يبقى إلزامي.</p>
+      <div class="entry-footer">
+        <div class="entry-tags"><span class="tag">Changelog</span><span class="tag">نموذج الحساب</span><span class="tag">تنبيه للمطورين</span></div>
+        <div class="entry-actions">
+          <a class="source-link" href="https://developers.facebook.com/documentation/business-messaging/whatsapp/account-model-evolution" target="_blank" rel="noopener">Meta for Developers — Updates to WhatsApp Business accounts</a>
+          <button class="copy-btn" type="button">نسخ الملخص</button>
+        </div>
+      </div>
+    </article>
+
     <article class="entry" data-date="2026-12-14">
       <span class="entry-date">14 ديسمبر 2026 — تطور تنظيمي</span>
       <h2 class="entry-title">هيئة المنافسة البريطانية (CMA) تصدر قرارًا مؤقتًا يجبر ميتا على إرجاع وكلاء الذكاء الاصطناعي المنافسين لواتساب في بريطانيا</h2>
@@ -556,7 +570,7 @@
 
   <footer class="page-footer">
     <span>الصفحة دي بتتحدث تلقائيًا كل يومين — الساعة 9 بالليل بتوقيت القاهرة.</span>
-    <span>آخر إعداد: 17 ديسمبر 2026</span>
+    <span>آخر إعداد: 18 ديسمبر 2026</span>
   </footer>
 </div>
 
